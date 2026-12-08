@@ -1,0 +1,34 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+**/build/
+**/.dart_tool/
+**/*.g.dart
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Python / FastAPI / ML
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / CLI artifacts
+node_modules/
+**/node_modules/
+.playwright-cli/
+~/
+
+# OS & Office files
+.DS_Store
+Thumbs.db
+*.xlsx
+~$*.xlsx
+~$*.docx
