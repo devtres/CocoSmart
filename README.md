@@ -1,10 +1,10 @@
-# 🥥 CocoSmart
+#CocoSmart
 
 **A Cross-Platform Decision Support System with Spatial GIS Farm Mapping, Yield Prediction, and Direct Trade for Partner Coconut Farming Organizations in Cavite**
 
 ---
 
-## 📌 Overview
+##Overview
 
 Smallholder coconut farmers and local agricultural organizations in upland Cavite still rely heavily on manual paper record-keeping, fragmented farm registries, and traditional estimation methods to monitor 45-to-60-day harvest cycles and coordinate supply chains. Without centralized spatial monitoring and direct market visibility, organizations struggle to forecast seasonal yield accurately, while smallholder farmers remain dependent on multi-layered middlemen—reducing farmgate profit margins.
 
