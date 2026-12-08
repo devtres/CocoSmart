@@ -1,10 +1,10 @@
-#CocoSmart
+## CocoSmart
 
 **A Cross-Platform Decision Support System with Spatial GIS Farm Mapping, Yield Prediction, and Direct Trade for Partner Coconut Farming Organizations in Cavite**
 
 ---
 
-##Overview
+## Overview
 
 Smallholder coconut farmers and local agricultural organizations in upland Cavite still rely heavily on manual paper record-keeping, fragmented farm registries, and traditional estimation methods to monitor 45-to-60-day harvest cycles and coordinate supply chains. Without centralized spatial monitoring and direct market visibility, organizations struggle to forecast seasonal yield accurately, while smallholder farmers remain dependent on multi-layered middlemen—reducing farmgate profit margins.
 
@@ -17,7 +17,7 @@ Smallholder coconut farmers and local agricultural organizations in upland Cavit
 
 ---
 
-## 👥 User Roles & Platforms
+## User Roles & Platforms
 
 | Role | Platform | Primary Capabilities |
 | :--- | :--- | :--- |
@@ -29,7 +29,7 @@ Smallholder coconut farmers and local agricultural organizations in upland Cavit
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
@@ -42,7 +42,7 @@ Smallholder coconut farmers and local agricultural organizations in upland Cavit
 
 ---
 
-## 🎯 Scope, Limitations & Quality Evaluation
+## Scope, Limitations & Quality Evaluation
 
 ### Key Boundaries
 * **Geographic & Organizational Coverage:** Scoped specifically to the registered partner farms and operations of the partner coconut NGO/cooperative in Cavite (not a province-wide census).
@@ -59,7 +59,7 @@ CocoSmart is evaluated among organization stakeholders (administrators, field of
 
 ---
 
-## 📂 Repository Contents
+## Repository Contents
 
 ### Current Files
 ```text
@@ -96,7 +96,7 @@ CocoSmart/
 
 ---
 
-## 🗓️ Project Timeline (Chapters 1–4)
+## Project Timeline (Chapters 1–4)
 
 | Phase | Target Window | Key Deliverables |
 | :--- | :--- | :--- |
@@ -110,17 +110,17 @@ Full interactive tracking is maintained in the team's internal project Gantt cha
 
 ---
 
-## 👨‍💻 Project Team
+## Project Team
 
 | Role | Name | Primary Responsibilities |
 | :--- | :--- | :--- |
 | **Project Manager** | Earl Dumancas | NGO/PCA Cavite outreach, dataset collection & cleaning, timeline tracking, adviser coordination |
 | **System Analyst** | Jiyan Panganiban | Chapters 1–4 documentation, client interviews, ERD & UI wireframes, ISO/IEC 25010 evaluation |
-| **Programmer** | Tito Pontañeles | Flutter (Web + Android), Neon PostgreSQL/PostGIS, `flutter_map` GIS, Python FastAPI & ML |
+| **Programmer** | Tito Pontañeles III | Flutter (Web + Android), Neon PostgreSQL/PostGIS, `flutter_map` GIS, Python FastAPI & ML |
 | **Capstone Adviser** | **Mr. Michael C. Galo** | Topic approval, technical guidance, manuscript review & pre-defense endorsement |
 
 ---
 
-## 📄 Academic Notice
+## Academic Notice
 
 This repository is developed strictly for academic capstone research purposes. All stakeholder and farm records collected during system prototyping and evaluation are handled in compliance with the **Philippine Data Privacy Act of 2012 (RA 10173)**.
